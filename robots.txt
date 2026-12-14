@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/listok-swipe-feed-real-estate-classifieds-website-php-script/sitemap.xml
